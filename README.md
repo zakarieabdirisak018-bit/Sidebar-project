@@ -1,7 +1,7 @@
 # Sidebar-project
 
 ## open sidebar and close
-sidebar open when you click menu icon and close when you click again.
+sidebar opens when you click menu icon and closes when you click again.
 
 ### close button
-sidebar closes if you click close icon
+sidebar closes also when you click close icon
