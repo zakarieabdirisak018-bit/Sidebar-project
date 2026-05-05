@@ -1,0 +1,96 @@
+
+
+*{
+  margin:0;
+  padding: 0;
+  box-sizing: border-box;
+  text-decoration: none;
+  font-family: Arial;
+  list-style: none;
+}
+body{
+  background-color: #d6eefd98;
+}
+
+.open-button{
+  position: fixed;
+  top: 30px;
+  right: 30px;
+  font-size: 50px;
+  color: #336666;
+  animation: animateOpen 2s infinite;
+}
+
+.Sidebar{
+  
+  height: 100vh;
+  background-color: white;
+  width: 400px;
+  transform: translateX(-600px);
+  transition: all 0.3s;
+}
+.header{
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+.close-button{
+  font-size: 1.5rem;
+  font-weight: bolder;
+  color: rgb(122, 2, 2);
+}
+.logo{
+  font-size: x-large;
+  font-family: Arial;
+  text-shadow: 0px 0.5px 6px rgb(134, 131, 131);
+}
+.logo span{
+  color: #336666;
+}
+
+.main ul li{
+  padding: 15px;
+  margin-top: 30px;
+  transition: background-color 0.3s;
+}
+
+ul li:hover{
+  background-color: #b1c5c5;
+}
+
+.social-links{
+  position: absolute;
+  bottom: 20px;
+  display: flex;
+  left: 80px;
+  
+}
+
+.social-links li i{
+  font-size: x-large;
+  color: #336666;
+  padding: 30px;
+}
+
+
+
+ul li a {
+  color: rgb(100, 97, 97);
+}
+
+.show-sidebar{
+  transform: translateX(0px);
+  transition: all 0.5s;
+  
+}
+@keyframes animateOpen{
+  0%{
+    font-size: 50px;
+  }
+  50%{
+    font-size: 35px;
+  }
+  100%{
+    font-size: 50px;
+  }
+}
